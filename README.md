@@ -1,9 +1,9 @@
 # SARS-CoV-2 whole-genome sequencing analysis (ERR5743893)
 
 A workflow from raw Illumina reads to called variants for SARS-CoV-2
-sample ERR5743893, aligned to the Wuhan-1 reference genome (MN908947).
-I built it as my first hands-on bioinformatics project while working
-through a SARS-CoV-2 genomic analysis course.
+sample ERR5743893, aligned to the Wuhan-1 reference genome (MN908947). 
+I built it as my first hands-on bioinformatics project while working 
+through a bioinformatics for biologists course.
 
 ## Pipeline
 1. Download reads from SRA (`fastq-dump`)
