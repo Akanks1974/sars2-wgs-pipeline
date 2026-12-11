@@ -14,7 +14,7 @@ through a bioinformatics for biologists course.
 6. Filter variants (`bcftools` 1.21: QUAL >= 20 and AF >= 0.5)
 7. Inspect the alignment in IGV
 
-All commands are in [commands.sh](command.sh). It is a record of what I
+All commands are in [command.sh](command.sh). It is a record of what I
 ran, not a script I re-ran from start to finish.
 
 ## Results
@@ -31,7 +31,7 @@ ran, not a script I re-ran from start to finish.
 
 **Read quality:** 
 
-![Coverage and reads across the genome](igv.png)
+![Coverage and reads across the genome](igv-app.png)
 
 *IGV view of reads mapped to MN908947.3. Coverage is uneven and ends
 before the 3' end of the genome.*
