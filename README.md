@@ -29,7 +29,11 @@ ran, not a script I re-ran from start to finish.
 | Raw variant records | 76 (75 SNPs, 1 indel), ts/tv 0.26 |
 | After filtering | 24 SNPs, ts/tv 1.44 |
 
-**Read quality:** 
+**Read quality:** Reads from ERR5743893 were aligned to the SARS-CoV-2 reference (MN908947.3) and achieved a high mean mapping quality of 59, indicating that most reads mapped uniquely and confidently.
+
+Coverage across the genome was uneven. The IGV view shows a peak of up to ~18,885x in some regions and sharp drops in others, and coverage ends before the 3' end of the genome. This pattern is typical of amplicon-based sequencing, where some primer pools amplify better than others. Low-coverage regions limit the confidence of variant calls there.
+
+Raw variant calling produced 76 variants (75 SNPs, 1 indel) with a ts/tv ratio of 0.26. This is well below the expected value, which suggests many false positives from sequencing or alignment errors. After quality filtering, 24 SNPs remained with a ts/tv of 1.44, which is much more biologically plausible and indicates that filtering removed much of the noise.
 
 ![Coverage and reads across the genome](igv-app.png)
 
