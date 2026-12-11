@@ -29,8 +29,7 @@ ran, not a script I re-ran from start to finish.
 | Raw variant records | 76 (75 SNPs, 1 indel), ts/tv 0.26 |
 | After filtering | 24 SNPs, ts/tv 1.44 |
 
-**Read quality:** [FILL IN: one sentence from the MultiQC report, e.g.
-how per-base quality looked and whether adapters were found.]
+**Read quality:** 
 
 ![Coverage and reads across the genome](igv.png)
 
@@ -54,8 +53,18 @@ before the 3' end of the genome.*
 The raw VCF looked like 76 variants, but many had QUAL = 0 and the
 transition/transversion ratio was only 0.26, which points to noise.
 After filtering, 24 SNPs remained and the ratio rose to 1.44.
-[FILL IN: one more real problem, e.g. tools missing in the active
-conda environment, or file paths and the zipped reference file.]
+
+Setting up the tools took longer than the analysis itself. `bwa index`
+first failed with `command not found` because bwa was not installed in
+my conda environment; installing it from bioconda fixed that. The next
+error was `fail to open file`: the reference FASTA I had downloaded was
+still a `.zip` file, and I was running the command from the wrong
+folder. After unzipping it into the project folder and working from
+there, indexing ran. Later, samtools was only installed in a separate
+conda environment (`samtools-env`), so I had to activate it before
+running the mapping statistics and variant filtering. These errors
+taught me to check `which <tool>` and `pwd` before debugging anything
+else.
 
 ## Files
 - `commands.sh`: all commands, in order
