@@ -14,7 +14,7 @@ through a SARS-CoV-2 genomic analysis course.
 6. Filter variants (`bcftools` 1.21: QUAL >= 20 and AF >= 0.5)
 7. Inspect the alignment in IGV
 
-All commands are in [commands.sh](commands.sh). It is a record of what I
+All commands are in [commands.sh](command.sh). It is a record of what I
 ran, not a script I re-ran from start to finish.
 
 ## Results
